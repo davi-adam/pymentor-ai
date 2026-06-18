@@ -1,0 +1,44 @@
+{
+    "variavel": {
+        "descricao": "Uma variável é usada para armazenar valores em memória.",
+        "exemplo": "nome = 'José'"
+    },
+
+    "lista": {
+        "descricao": "Uma lista armazena múltiplos valores.",
+        "exemplo": "nomes = ['Ana', 'João']"
+    },
+
+    "funcao": {
+        "descricao": "Uma função permite reutilizar código.",
+        "exemplo": "def saudacao():"
+    },
+
+    "indexerror": {
+        "descricao": "Ocorre quando tentamos acessar um índice que não existe."
+    },
+
+    "keyerror": {
+        "descricao": "Ocorre quando tentamos acessar uma chave inexistente em um dicionário."
+    },
+
+    "tupla": {
+    "descricao": "Uma tupla é uma coleção ordenada e imutável de elementos.",
+    "exemplo": "cores = ('azul', 'verde', 'vermelho')"
+    },
+
+    "dicionario": {
+    "descricao": "Um dicionário armazena dados em pares chave e valor.",
+    "exemplo": "pessoa = {'nome': 'José', 'idade': 25}"
+    },
+
+    "for": {
+    "descricao": "O laço for é usado para percorrer elementos de uma sequência.",
+    "exemplo": "for numero in range(5):"
+    },
+
+    "while": {
+    "descricao": "O laço while executa enquanto uma condição for verdadeira.",
+    "exemplo": "while contador < 5:"
+    }
+}
